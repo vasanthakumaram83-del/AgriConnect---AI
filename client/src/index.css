@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1B4332;
+  --color-secondary: #2D6A4F;
+  --color-accent: #40916C;
+  --color-mint-light: #74C69D;
+  --color-mint-lighter: #B7E4C7;
+  --color-mint-lightest: #D8F3DC;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}

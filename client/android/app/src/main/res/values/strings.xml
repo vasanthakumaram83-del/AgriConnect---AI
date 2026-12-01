@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">AgriConnect AI</string>
+    <string name="title_activity_main">AgriConnect AI</string>
+    <string name="package_name">ai.agriconnect.app</string>
+    <string name="custom_url_scheme">ai.agriconnect.app</string>
+</resources>
